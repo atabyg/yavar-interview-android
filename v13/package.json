@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
+    "@capacitor/app": "^6.0.2",
     "@capacitor/core": "^6.2.0",
     "@capacitor/filesystem": "^6.0.2",
     "@capacitor/preferences": "^6.0.3",
@@ -18,14 +19,10 @@
     "@fontsource/vazirmatn": "^5.1.0",
     "html2canvas": "^1.4.1",
     "jspdf": "^2.5.2",
-    "lucide-react": "^0.469.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "xlsx": "^0.18.5",
-    "@fontsource/amiri": "^5.1.0",
-    "@capacitor/app": "^6.0.2",
     "onnxruntime-web": "~1.23.0",
-    "qrcode": "^1.5.4"
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@capacitor/assets": "^3.0.5",
